@@ -26,6 +26,7 @@ members = [
     "crates/pipette-ovms",
     "crates/pipette-trt-edgellm",
     "crates/pipette-android",
+    "crates/pipette-cactus",
     "crates/pipette-torch-oai",
     "crates/pipette-cli",
     "tools/pipette-ios-proxy",

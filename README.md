@@ -1,5 +1,9 @@
 # Pipette Clients
 
+> **Take-home (Cactus in Pipette):** end-to-end latency on the Cactus engine,
+> on Android through a Rust CLI. Start at
+> [crates/pipette-cactus/README.md](crates/pipette-cactus/README.md).
+
 Benchmark runners for evaluating large language model (LLM) inference engines
 on edge devices,
 from host-native CLIs to native iOS and Android apps. The CLIs are Rust; the iOS

@@ -1353,6 +1353,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "pipette-cactus"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "pipette-ops",
+ "pipette-plan-types",
+ "pipette-readiness",
+ "serde",
+ "serde_json",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "pipette-cli"
 version = "0.1.0"
 dependencies = [
